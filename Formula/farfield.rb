@@ -11,7 +11,7 @@ class Farfield < Formula
 
   def install
     bin.install "bin/farfield"
-    (share/"farfield").install "share/farfield/asn.bin" if File.exist?("share/farfield/asn.bin")
+    pkgshare.install "share/farfield/asn.bin" if File.exist?("share/farfield/asn.bin")
     doc.install "README.md"
   end
 
