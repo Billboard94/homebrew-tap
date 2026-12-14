@@ -1,15 +1,13 @@
-# farfield, from https://github.com/Billboard94/farfield (`brew install billboard94/tap/farfield`).
-# Copied from each release's farfield.rb asset (seal.yml fills in `version` and `sha256`).
+# farfield, from https://github.com/Billboard94/farfield.
+# Copied from each release's farfield.rb asset.
 class Farfield < Formula
-  desc "Shows which services talk to the internet, and lets you silence them"
+  desc "Shows which services talk to the internet, how much, and where"
   homepage "https://nearfield-hq.de/farfield"
-  version "0.1.0"
+  url "https://github.com/Billboard94/farfield/releases/download/v0.1.0/farfield-0.1.0-macos-universal.tar.gz"
+  sha256 "b8242dd5996df888903682bcc91ca918b7744e4b03277e7a60d0d748ecb8ef1b"
   license any_of: ["MIT", "Apache-2.0"]
 
-  on_macos do
-    url "https://github.com/Billboard94/farfield/releases/download/v#{version}/farfield-#{version}-macos-universal.tar.gz"
-    sha256 "b8242dd5996df888903682bcc91ca918b7744e4b03277e7a60d0d748ecb8ef1b"
-  end
+  depends_on :macos
 
   def install
     bin.install "bin/farfield"
@@ -19,8 +17,9 @@ class Farfield < Formula
 
   def caveats
     <<~EOS
-      farfield watches without privileges. To silence services, install
-      Farfield Shield (a separate, notarised app) and run `farfield doctor`.
+      farfield watches without privileges. Silencing services needs Farfield
+      Shield, a Network Extension that is not released yet. `farfield doctor`
+      shows what is set up.
     EOS
   end
 
