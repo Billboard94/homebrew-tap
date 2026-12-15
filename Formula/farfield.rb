@@ -3,8 +3,8 @@
 class Farfield < Formula
   desc "Shows which services talk to the internet, how much, and where"
   homepage "https://nearfield-hq.de/farfield"
-  url "https://github.com/Billboard94/farfield/releases/download/v0.1.1/farfield-0.1.1-macos-universal.tar.gz"
-  sha256 "2edb1eb704fc0375a329ccebb313a5f0eff3211387f641e7711240edfa26cae5"
+  url "https://github.com/Billboard94/farfield/releases/download/v0.1.2/farfield-0.1.2-macos-universal.tar.gz"
+  sha256 "ce9fb579739a5f3ed6d3f861ee3bdf279dd25fccdd2555bdadcca458fa07b644"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
