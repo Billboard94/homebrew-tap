@@ -1,6 +1,7 @@
 # Nearfield Homebrew tap
 
 ```sh
+brew trust billboard94/tap      # Homebrew loads a third-party tap only once you trust it
 brew install billboard94/tap/farfield
 brew install --cask billboard94/tap/farfield-shield   # optional: silencing on macOS
 ```
