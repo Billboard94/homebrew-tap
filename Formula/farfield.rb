@@ -3,8 +3,8 @@
 class Farfield < Formula
   desc "Shows which services talk to the internet, how much, and where"
   homepage "https://nearfield-hq.de/farfield"
-  url "https://github.com/Billboard94/farfield/releases/download/v0.1.2/farfield-0.1.2-macos-universal.tar.gz"
-  sha256 "ce9fb579739a5f3ed6d3f861ee3bdf279dd25fccdd2555bdadcca458fa07b644"
+  url "https://github.com/Billboard94/farfield/releases/download/v0.1.3/farfield-0.1.3-macos-universal.tar.gz"
+  sha256 "a6fec718e1b999c1e2b5dbfc4d47e4fb55912015f18303b5a037384f25f104cc"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
@@ -18,8 +18,9 @@ class Farfield < Formula
   def caveats
     <<~EOS
       farfield watches without privileges. Silencing services needs Farfield
-      Shield, a Network Extension that is not released yet. `farfield doctor`
-      shows what is set up.
+      Shield, a Network Extension: FarfieldShield-#{version}.zip on the
+      release page, unzipped into /Applications. `farfield doctor` shows
+      what is set up.
     EOS
   end
 
