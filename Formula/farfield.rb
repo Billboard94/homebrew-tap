@@ -3,8 +3,8 @@
 class Farfield < Formula
   desc "Shows which services talk to the internet, how much, and where"
   homepage "https://nearfield-hq.de/farfield"
-  url "https://github.com/Billboard94/farfield/releases/download/v0.1.3/farfield-0.1.3-macos-universal.tar.gz"
-  sha256 "a6fec718e1b999c1e2b5dbfc4d47e4fb55912015f18303b5a037384f25f104cc"
+  url "https://github.com/Billboard94/farfield/releases/download/v0.1.4/farfield-0.1.4-macos-universal.tar.gz"
+  sha256 "365c653430c32068442a1d799fbd843fd36e97b2283382be6cdd71fe2b2dc8b0"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
@@ -27,7 +27,7 @@ class Farfield < Formula
 
   test do
     assert_match "farfield #{version}", shell_output("#{bin}/farfield --version")
-    # P1: the self-check finds no far-field socket of its own.
-    assert_match "\"far\": 0", shell_output("#{bin}/farfield doctor --json")
+    # P1/M14: the self-check passes — farfield holds no network connections at all.
+    assert_match "\"ok\": true", shell_output("#{bin}/farfield doctor --json")
   end
 end
