@@ -1,6 +1,6 @@
 cask "farfield-shield" do
-  version "0.1.3"
-  sha256 "ec717fc00bfeb0c934578948e3bfc754fdeb5cd68dba84825655d1974f300a53"
+  version "0.1.5"
+  sha256 "09f1902c6d8b08f2903033eb9ea346098480f8ebcf2ae2cf1a8f92fcb8e3bf86"
 
   url "https://github.com/Billboard94/farfield/releases/download/v#{version}/FarfieldShield-#{version}.zip"
   name "Farfield Shield"
